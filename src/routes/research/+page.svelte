@@ -27,7 +27,9 @@
 
 	<h2 class="text-xl font-serif font-medium text-foreground mb-3">Machine Learning</h2>
 	<p class="my-4 text-[0.925rem] text-muted-foreground leading-relaxed">
-        I'm broadly interested in <span class="text-foreground font-medium">Deep Learning</span>, particularly foundational architecture research and deep representation learning. Currently, I'm working on <span class="text-foreground font-medium">looped transformer architectures</span> for <span class="text-foreground font-medium">few-shot reasoning</span> and <span class="text-foreground font-medium">test-time adaptation</span>.
+        I'm interested in fundamental research on deep learning architectures, particularly how <span class="text-foreground font-medium">architectural inductive biases</span> give rise to effective computational mechanisms and representations, and how these principles can be leveraged to develop new models and learning methods.
+        
+        Currently, I'm working on <span class="text-foreground font-medium">looped transformer architectures</span> for <span class="text-foreground font-medium">few-shot reasoning</span> and <span class="text-foreground font-medium">test-time adaptation</span>.
 	</p>
 
     <Separator class="my-6" />
