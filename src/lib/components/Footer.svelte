@@ -4,6 +4,7 @@
 	// import Youtube from '$lib/icons/Youtube.svelte';
 	// import Discord from '$lib/icons/Discord.svelte';
 	import LinkedIn from '$lib/icons/LinkedIn.svelte';
+	import X from '$lib/icons/X.svelte';
 	import { Tooltip, TooltipContent, TooltipTrigger, TooltipProvider } from '$lib/components/ui/tooltip/index.js';
 	import { SITE } from '$lib/config.js';
 </script>
@@ -36,6 +37,9 @@
 					</TooltipTrigger>
 					<TooltipContent>@{SITE.social.discord.username}</TooltipContent>
 				</Tooltip> -->
+				<a href="/redirect/x" aria-label="X" class="text-muted-foreground transition-colors hover:text-foreground">
+					<X size={18} />
+				</a>
 				<a href="/redirect/linkedin" aria-label="LinkedIn" class="text-muted-foreground transition-colors hover:text-foreground">
 					<LinkedIn size={18} />
 				</a>

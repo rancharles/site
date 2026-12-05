@@ -2,8 +2,10 @@
 	import { Separator } from '$lib/components/ui/separator/index.js';
 	import Github from '$lib/icons/Github.svelte';
 	import LinkedIn from '$lib/icons/LinkedIn.svelte';
+	import X from '$lib/icons/X.svelte';
 	import Mail from '$lib/icons/Mail.svelte';
 	import { SITE } from '$lib/config.js';
+	import A from './blog/mdsvex/a.svelte';
 </script>
 
 <svelte:head>
@@ -26,21 +28,24 @@
 			<img
 				src="/charles.png"
 				alt={SITE.owner.name}
-				class="absolute inset-0 h-full w-full object-contain object-top transition-opacity duration-300 group-hover:opacity-0"
+				class="absolute inset-0 h-full w-full object-contain object-top transition-opacity duration-300"
 			/>
-			<img
+			<!-- <img
 				src="/charles_formal.jpg"
 				alt={SITE.owner.name}
 				aria-hidden="true"
 				class="absolute inset-0 h-full w-full object-contain object-top opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-			/>
+			/> -->
 		</div>
 		<div class="flex flex-col gap-1.5 sm:pt-1">
 			<h1 class="text-3xl font-display font-semibold text-foreground">{SITE.owner.name}</h1>
-			<p class="text-sm text-muted-foreground">Undergraduate Student at UBC</p>
+			<p class="text-sm text-muted-foreground">CS and Math at UBC</p>
 			<div class="flex items-center gap-3.5 mt-1.5">
 				<a href="/redirect/github" aria-label="GitHub" class="text-muted-foreground hover:text-foreground transition-colors">
 					<Github size={18} />
+				</a>
+				<a href="/redirect/x" aria-label="X" class="text-muted-foreground hover:text-foreground transition-colors">
+					<X size={18} />
 				</a>
 				<a href="/redirect/linkedin" aria-label="LinkedIn" class="text-muted-foreground hover:text-foreground transition-colors">
 					<LinkedIn size={18} />
@@ -65,10 +70,13 @@
 			<a href="https://you.ubc.ca/ubc_programs/mathematics-vancouver-bsc/" class="text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors">Mathematics</a>.
 		</p>
 		<p>
-            Currently, I'm working as a Machine Learning Research Intern on the LLM Reasoning team at <a href="https://github.com/huawei-noah" class="text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors">Huawei Canada's Noah's Ark Lab</a>. I focus on <span class="text-foreground font-medium">looped transformer architectures</span> for <span class="text-foreground font-medium">few-shot reasoning</span> and <span class="text-foreground font-medium">test-time adaptation</span>. I'm also doing research in <span class="text-foreground font-medium">extremal combinatorics</span>, proving extensions of Erdős–Ko–Rado type intersection theorems.
+            I'm currently working as a Machine Learning Research Intern on the LLMs and Reasoning team at <a href="https://github.com/huawei-noah" class="text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors">Noah's Ark Lab</a>, where I'm improving looped transformer architectures for few-shot reasoning.
 		</p>
         <p>
-            On the side, I compete in competitive programming; I'm an <a href="https://icpc.cs.ubc.ca/team#2026" class="text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors">ICPC World Finalist</a> with the UBC team. I also run, read, and scroll a bit too much.
+            I'm also working in an extremal combinatorics research group under <a href="https://sites.google.com/view/gabrielcurrier" class="text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors">Dr. Gabriel Currier</a>, where we're proving extensions of Erdős–Ko–Rado type intersection theorems.
+		</p>
+        <p>
+            As a hobby I compete in programming competitions. In 2025-2026 I qualified for the <a href="https://icpc.cs.ubc.ca/team#2026" class="text-foreground underline underline-offset-4 decoration-border hover:decoration-foreground transition-colors">ICPC World Finals</a> with the UBC team. I also enjoy running, photography and chess, at a casual level.
 		</p>
 	</div>
 

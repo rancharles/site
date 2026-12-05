@@ -12,6 +12,7 @@ const redirectMap: { [key: string]: string } = {
 	codeforces: SITE.social.codeforces,
 	dmoj:       SITE.social.dmoj,
 	linkedin:   SITE.social.linkedin,
+	x:          SITE.social.x,
 	gallery:    SITE.social.gallery,
 	resume:     SITE.redirects.resume,
 };

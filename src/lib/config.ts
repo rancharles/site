@@ -28,6 +28,7 @@ export const SITE = {
 		youtube:    'https://www.youtube.com/channel/UClZN6f71XImxoznqJ4jPknw',
 		instagram:  'https://www.instagram.com/rancharles/',
 		linkedin:   'https://www.linkedin.com/in/charlesran/',
+		x:          'https://x.com/charlesran_',
 		steam:      'https://steamcommunity.com/id/cranberry128/',
 		shadertoy:  'https://www.shadertoy.com/user/IAmLegend',
 		codeforces: 'https://codeforces.com/profile/cran',
