@@ -4,12 +4,12 @@
 
 	import { SITE } from '$lib/config.js';
 
-	const achievements: App.Achievement[] = [
-		{ title: '11th Place, ICPC NA Championship', date: '2026 March' },
-		{ title: '3rd Place, ICPC NA West Regional', date: '2025 November' },
-		{ title: 'Putnam Competition Top 200', date: '2024 December' },
-		{ title: 'Canadian Open Math Competition Champion', date: '2023 October' }
-	];
+	// const achievements: App.Achievement[] = [
+	// 	{ title: '11th Place, ICPC NA Championship', date: '2026 March' },
+	// 	{ title: '3rd Place, ICPC NA West Regional', date: '2025 November' },
+	// 	{ title: 'Putnam Competition Top 200', date: '2024 December' },
+	// 	{ title: 'Canadian Open Math Competition Champion', date: '2023 October' }
+	// ];
 </script>
 
 <svelte:head>
@@ -25,18 +25,11 @@
 
 	<Separator class="my-6" />
 
-	<h2 class="text-xl font-serif font-medium text-foreground mb-3">Machine Learning</h2>
 	<p class="my-4 text-[0.925rem] text-muted-foreground leading-relaxed">
         I'm interested in fundamental research on deep learning architectures, particularly how <span class="text-foreground font-medium">architectural inductive biases</span> give rise to effective computational mechanisms and representations, and how these principles can be leveraged to develop new models and learning methods.
-        
-        Currently, I'm working on <span class="text-foreground font-medium">looped transformer architectures</span> for <span class="text-foreground font-medium">few-shot reasoning</span> and <span class="text-foreground font-medium">test-time adaptation</span>.
-	</p>
-
-    <Separator class="my-6" />
-
-	<h2 class="text-xl font-serif font-medium text-foreground mb-3">Mathematics</h2>
+    </p>
 	<p class="my-4 text-[0.925rem] text-muted-foreground leading-relaxed">
-		I'm primarily interested in <span class="text-foreground font-medium">Combinatorics</span>, with a secondary interest in <span class="text-foreground font-medium">Number Theory</span>. Currently, I'm working on proving extensions of Erdős–Ko–Rado type intersection theorems.
+		In pure math, I have an interest in Analytic Number Theory and Combinatorial Number Theory.
 	</p>
 
     <Separator class="my-6" />
